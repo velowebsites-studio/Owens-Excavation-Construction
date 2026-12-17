@@ -130,3 +130,20 @@ details p{color:#4c5766;line-height:1.65}
   .site-footer{grid-template-columns:1fr}
   .mobile-cta{display:flex;position:fixed;left:1rem;right:1rem;bottom:1rem;z-index:60;justify-content:center;background:var(--gold);color:#111;font-weight:900;border-radius:999px;padding:1rem;box-shadow:0 18px 45px rgba(0,0,0,.35)}
 }
+
+/* Heritage / established layer */
+h1,h2{font-family:Fraunces,Archivo,Georgia,serif;letter-spacing:-.035em}
+.brand-mark{border-radius:50%;border:2px solid rgba(255,255,255,.35)}
+.hero-proof span:first-child{background:var(--gold);color:#111;border-color:transparent}
+.heritage{background:linear-gradient(180deg,#efe6d4,#f8f3e8);color:var(--dark);border-block:1px solid #d8cbb2}
+.heritage-grid{display:grid;grid-template-columns:280px minmax(0,1fr);gap:2.5rem;align-items:center;width:min(1180px,100%);margin:0 auto}
+.heritage-badge{aspect-ratio:1;border-radius:50%;display:grid;place-items:center;text-align:center;background:radial-gradient(circle at 35% 30%,#2a3a2f,#101a13 68%);color:#f8f3e8;border:8px double #c9a227;box-shadow:0 30px 70px rgba(20,26,34,.25);padding:2rem}
+.heritage-badge span{font-family:Fraunces,Georgia,serif;font-size:5.2rem;line-height:.8;font-weight:900;color:var(--gold2)}
+.heritage-badge strong{display:block;font-family:Archivo;letter-spacing:.24em;text-transform:uppercase;margin-top:.4rem}
+.heritage-badge small{display:block;color:#d8cbb2;letter-spacing:.16em;text-transform:uppercase;margin-top:.35rem}
+.heritage p{color:#3d4754;font-size:1.1rem;line-height:1.75;max-width:72ch}
+.timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.6rem}
+.timeline div{border-top:3px solid #b96a00;background:rgba(255,255,255,.55);border-radius:0 0 18px 18px;padding:1rem}
+.timeline strong{display:block;font-family:Archivo;margin-bottom:.35rem}
+.timeline span{color:#5d6875;line-height:1.55}
+@media (max-width:760px){.heritage-grid{grid-template-columns:1fr}.heritage-badge{width:min(260px,80vw);margin:0 auto}.timeline{grid-template-columns:1fr}}
